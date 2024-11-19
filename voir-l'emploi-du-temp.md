@@ -1,4 +1,4 @@
-# Tuto acceder à l'emploid du temp pronote depuis les oridanteur du lycée
+# Tuto accéder à l'emploi du temp pronote depuis les oridanteur du lycée
 ## Etape 1 Allumer l'ordinateur
 1. Verifier que l'ordinateur est brancher à la prises de courant
 2. Appuyer sur le bouton "power" 
