@@ -3,6 +3,8 @@
 1. Vérifier que l'ordinateur est brancher à la prises de courant
 2. Appuyer sur le bouton "power" 
 ![power](Power.png)
+![Power](https://github.com/user-attachments/assets/15c25d29-9a72-44dd-941c-286187f63e93)
+
 3. vérifier que le câble RJ45 est branché
 
 ## Etape 2 Ce connecter sur l'ordinateur 
