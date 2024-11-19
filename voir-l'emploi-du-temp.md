@@ -10,7 +10,9 @@
 ## Etape 2 Ce connecter sur l'ordinateur 
 1. utiliser les identifiant fournis pour vous
 ## Etape 3 Accéder à un navigateur web
-1. Appuyer sur la touche Windows de votre clavier
+1. Appuyer sur la touche
+![Calvier](https://github.com/user-attachments/assets/2cbf194f-57df-4982-b1b6-a0ae824f7e2f)
+ Windows de votre clavier
 ![clavier](Calvier.png)
 2. Taper au clavier "google chrome"
 3. appuyer sur la touche enter de votre clavier
