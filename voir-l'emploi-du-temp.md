@@ -1,28 +1,28 @@
-# Tuto accéder à l'emploi du temp pronote depuis les oridanteur du lycée
+# Tuto accéder à l'emploi du temp pronote depuis les ordinateur du lycée
 ## Etape 1 Allumer l'ordinateur
-1. Verifier que l'ordinateur est brancher à la prises de courant
+1. Vérifier que l'ordinateur est brancher à la prises de courant
 2. Appuyer sur le bouton "power" 
 ![power](Power.png)
-3. verifier que le cable RJ45 est branché
+3. vérifier que le câble RJ45 est branché
 
-## Etape 2 Ce conecter sur l'ordinateur 
-1. utliser les identifiant fournis pour vous
-## Etape 3 Acceder à un navigateur web
-1. Appuyer sur la touche windows de votre clavier
+## Etape 2 Ce connecter sur l'ordinateur 
+1. utiliser les identifiant fournis pour vous
+## Etape 3 Accéder à un navigateur web
+1. Appuyer sur la touche Windows de votre clavier
 ![clavier](Calvier.png)
 2. Taper au clavier "google chrome"
 3. appuyer sur la touche enter de votre clavier
-## Etape 4 Aller sur la plateform atrium
+## Etape 4 Aller sur la plateforme atrium
 1. dans la barre de recherche et taper atrium
 ![Google](Google.png)
 2. Cliquer sur le premier lien
-## Etape 5 Acceder a pronote
+## Etape 5 Accéder a Pronote
 1. cliquer sur ouvrir la session
-![image d'aceuil atrium](./image_dacceuil_atrium.png)
-2. Rensiegner vos identifiant
-3. cliquer sur l'onglet pronote
+![image d'accueil atrium](./image_dacceuil_atrium.png)
+2. Renseigner vos identifiant
+3. cliquer sur l'onglet Pronote
 ![image d'atrium](image_atrium.png)
-## Etape aller dans l'emploid du temps
-1. appuyer sur le bouton vie scoliare ou cliquer sur la fleche qui est à 
-coté de l'emploid du temp du jour
-![image de pronote](Pronote.png)
+## Etape 6 aller dans l'emploi du temps
+1. appuyer sur le bouton vie scolaire ou cliquer sur la flèche qui est à 
+coté de l'emploi du temp du jour
+![image de Pronote](Pronote.png)
