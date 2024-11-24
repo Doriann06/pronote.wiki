@@ -34,7 +34,7 @@
 ## Etape 6 accéder au devoir a faire
 1. cliquer sur le bouton cahier de texte
 <img width="960" alt="Cahier_texte" src="https://github.com/user-attachments/assets/f11b9458-22d3-4270-b49b-d20224647291">
-2. maintenant que vous ê
+2. maintenant que vous êtes sur la page informant ce qui c'est lors de chaque cours cliquer sur le bouton travail a faire
+
 <img width="923" alt="Travail_a_faire" src="https://github.com/user-attachments/assets/ae2e48f1-39ea-41ea-a111-beaa1b556d30">
-tes sur la page informant ce qui c'est lors de chaque cours cliquer sur le bouton travail a faire
 
