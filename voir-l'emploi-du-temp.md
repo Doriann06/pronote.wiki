@@ -18,15 +18,22 @@
 3. appuyer sur la touche enter de votre clavier
 ## Etape 4 Aller sur la plateforme atrium
 1. dans la barre de recherche et taper atrium
-![Google](Google.png)
+
+![Google](https://github.com/user-attachments/assets/1f6f53e5-c07e-432b-9a15-d9f000c9bef2)
+
 2. Cliquer sur le premier lien
 ## Etape 5 Accéder a Pronote
 1. cliquer sur ouvrir la session
-![image d'accueil atrium](./image_dacceuil_atrium.png)
+![image_dacceuil_atrium](https://github.com/user-attachments/assets/1cac0c8b-016a-472e-b722-a156e2eeb740)
+
+
 2. Renseigner vos identifiant
 3. cliquer sur l'onglet Pronote
-![image d'atrium](image_atrium.png)
+
+![image_atrium](https://github.com/user-attachments/assets/0640b333-8442-451f-9bf3-6f770ddb0ac7)
+
 ## Etape 6 aller dans l'emploi du temps
 1. appuyer sur le bouton vie scolaire ou cliquer sur la flèche qui est à 
 coté de l'emploi du temp du jour
-![image de Pronote](Pronote.png)
+![Pronote](https://github.com/user-attachments/assets/58a7c614-85a9-4d6b-8acd-4607e63bbb78)
+
