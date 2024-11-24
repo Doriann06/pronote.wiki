@@ -2,7 +2,7 @@
 ## Etape 1 Allumer l'ordinateur
 1. Verifier que l'ordinateur est brancher à la prises de courant
 2. Appuyer sur le bouton "power" 
-![power](Power.png)
+
 ![Power](https://github.com/user-attachments/assets/898a4249-ffdf-4acd-bdc7-d3c5ef156550)
 
 3. verifier que le cable RJ45 est branché
