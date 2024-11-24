@@ -23,7 +23,8 @@
 2. Cliquer sur le premier lien
 ## Etape 5 Acceder a pronote
 1. cliquer sur ouvrir la session
-![image_atrium](https://github.com/user-attachments/assets/215815a4-03f5-443e-9b29-0edf3c5ff178)
+![image_dacceuil_atrium](https://github.com/user-attachments/assets/d4679188-9802-4511-983e-bafc83ceade6)
+
 
 
 2. Rensiegner vos identifiant
