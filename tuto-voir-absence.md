@@ -11,7 +11,9 @@
 1. utliser les identifiant fournis pour vous
 ## Etape 3 Acceder à un navigateur web
 1. Appuyer sur la touche windows de votre clavier
-![Uploading Calvier.png…]()
+![Calvier](https://github.com/user-attachments/assets/6a2fd22a-1bf7-4df2-ba71-961b26bb4afe)
+
+
 
 2. Taper au clavier "google chrome"
 3. appuyer sur la touche enter de votre clavier
@@ -34,3 +36,4 @@
 
 ## Etape 6 au abcence
 1. descend  avec la molettes et cliquer sur la flèche sur l'onglet carnet de correspondance
+<img width="960" alt="Carnet" src="https://github.com/user-attachments/assets/01671426-4e92-40bc-a2a0-cad8c83ddd8a">
